@@ -127,3 +127,15 @@ form button{justify-self:start;font:inherit;font-weight:600;cursor:pointer;min-h
 .hero-b .portada{margin:clamp(12px,2vw,28px) auto 0;width:min(1100px,92vw);position:relative;transform:rotate(-1deg);border:2px solid var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.6);overflow:hidden}
 .hero-b .portada img{display:block;width:100%;height:auto}
 .contacto .retrato-mini{width:min(200px,45vw);aspect-ratio:4/5;margin-top:28px;transform:rotate(-2deg);box-shadow:8px 8px 0 var(--rojo)}
+
+/* Pantalla completa */
+.completa{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px;display:grid;place-items:center;border:0;background:rgba(10,10,10,.55);color:var(--ink);cursor:pointer}
+.completa:hover{background:var(--rojo)}
+.visor.pantalla{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;background:#000}
+.visor.pantalla .pista{flex:1;height:auto;min-height:0;aspect-ratio:auto}
+.visor.pantalla .pista figure{padding:0}
+.visor.pantalla .tiras{display:none}
+.visor.pantalla .pie-foto{padding:8px max(3vw,16px)}
+.visor.pantalla .flecha{top:50%}
+.visor.pantalla .completa svg path{d:path("M9 3v6H3M21 9h-6V3M15 21v-6h6M3 15h6v6")}
+body.sin-scroll{overflow:hidden}

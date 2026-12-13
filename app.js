@@ -42,6 +42,41 @@
       if (e.key === 'ArrowRight') { e.preventDefault(); ir(actual + 1); }
       if (e.key === 'ArrowLeft') { e.preventDefault(); ir(actual - 1); }
     });
+
+    // ---------- Pantalla completa ----------
+    const visor = document.getElementById('visor');
+    const bpc = document.createElement('button');
+    bpc.type = 'button'; bpc.className = 'completa'; bpc.setAttribute('aria-label', 'Full screen');
+    bpc.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>';
+    visor.appendChild(bpc);
+    const enPC = () => visor.classList.contains('pantalla');
+    const fijar = on => {
+      visor.classList.toggle('pantalla', on);
+      document.body.classList.toggle('sin-scroll', on);
+      bpc.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen');
+      requestAnimationFrame(() => ir(actual));
+    };
+    const alternar = () => {
+      if (!enPC()) {
+        fijar(true);
+        if (visor.requestFullscreen) visor.requestFullscreen().catch(() => {});
+        else if (visor.webkitRequestFullscreen) visor.webkitRequestFullscreen();
+      } else {
+        if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        else if (document.webkitFullscreenElement && document.webkitExitFullscreen) document.webkitExitFullscreen();
+        fijar(false);
+      }
+    };
+    bpc.addEventListener('click', alternar);
+    pista.addEventListener('dblclick', alternar);
+    const alSalir = () => { if (!document.fullscreenElement && !document.webkitFullscreenElement && enPC()) fijar(false); };
+    document.addEventListener('fullscreenchange', alSalir);
+    document.addEventListener('webkitfullscreenchange', alSalir);
+    document.addEventListener('keydown', e => {
+      if (e.target.matches('input,textarea')) return;
+      if (e.key === 'f' || e.key === 'F') alternar();
+      if (e.key === 'Escape' && enPC()) fijar(false);
+    });
     const m = location.hash.match(/^#foto-(\d+)$/);
     marcar(0);
     if (m) requestAnimationFrame(() => ir(+m[1] - 1));
