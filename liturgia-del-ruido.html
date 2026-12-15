@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liturgia del ruido · Exposición · F.R. Onetti</title>
+<meta name="description" content="Liturgia del ruido: exposición de fotografía de F.R. Onetti en el Edificio Cultural Villa de Otura, del 18 de diciembre al 10 de enero.">
+<meta name="author" content="F.R. Onetti">
+<meta property="og:title" content="F.R. Onetti Photography">
+<meta property="og:image" content="01-666.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+<style>
+.expo{padding:clamp(28px,5vw,72px) max(5vw,16px);max-width:1180px;margin:0 auto}
+.expo .tit{font-family:"Anton",Impact,sans-serif;font-size:clamp(56px,11vw,170px);line-height:.9;text-transform:uppercase;margin:0}
+.expo .tit span{color:var(--rojo)}
+.expo .sub{margin:14px 0 0;color:var(--dim);letter-spacing:.18em;text-transform:uppercase;font-size:14px}
+.expo .lema{font-size:clamp(22px,3vw,34px);margin:28px 0 0}
+.expo .datos-expo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin:38px 0 0;padding:24px;border:1px solid var(--linea);background:rgba(10,10,10,.78)}
+.expo .datos-expo h2{font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--rojo);margin:0 0 6px}
+.expo .datos-expo p{margin:0}
+.expo .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.expo .acciones .boton{margin:0}
+.expo .acciones .sec{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.expo .acciones .sec:hover{background:var(--ink);color:#0a0a0a}
+.expo .videos{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:48px;align-items:start}
+.expo .videos h2{grid-column:1/-1;font-size:clamp(30px,4vw,48px);text-transform:uppercase;margin:0}
+.expo .vid{margin:0;background:#000;border:1px solid var(--linea)}
+.expo .vid iframe{display:block;width:100%;border:0}
+.expo .vid.h iframe{aspect-ratio:16/9}
+.expo .vid.v iframe{aspect-ratio:9/16;max-height:80svh}
+.expo .vid figcaption{padding:8px 12px;font-size:14px;color:var(--dim)}
+.expo .nota{margin-top:42px;color:var(--dim);max-width:60ch}
+@media (max-width:760px){.expo .videos{grid-template-columns:1fr}.expo .vid.v{max-width:360px}}
+</style>
+</head>
+<body>
+<div class="fondo" aria-hidden="true"><picture>
+  <source media="(max-width: 800px)" srcset="fondo-orange-movil.jpg">
+  <img src="fondo-orange.jpg" alt="">
+</picture></div>
+<header class="top">
+  <a class="marca" href="index.html">F.R. Onetti <b>Photography</b></a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="liturgia-del-ruido.html" aria-current="page">Liturgia del ruido</a>
+    <a href="gente-en-sitios.html">People in Places</a>
+    <a href="no-lugar.html">Non-Place</a>
+    <a href="el-globero.html">El globero</a>
+    <a href="fauna.html">Fauna</a>
+    <a href="granada-noir.html">Granada noir</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="expo">
+  <h1 class="tit">Liturgia <span>del ruido</span></h1>
+  <p class="sub">Exposición de fotografía · F.R. Onetti</p>
+  <p class="lema">Lo que suena también se mira.</p>
+
+  <section class="datos-expo" aria-label="Datos de la exposición">
+    <div><h2>Fechas</h2><p>Del 18 de diciembre al 10 de enero</p></div>
+    <div><h2>Inauguración</h2><p>Viernes 18 de diciembre, 19:30 h<br>Con intervención del autor</p></div>
+    <div><h2>Lugar</h2><p>Edificio Cultural Villa de Otura<br>C/ Jorge Guillén (esquina Severo Ochoa), Granada</p></div>
+    <div><h2>Con el apoyo de</h2><p>Asociación AFOD</p></div>
+  </section>
+
+  <div class="acciones">
+    <a class="boton" href="https://maps.google.com/?q=37.08999,-3.63864" target="_blank" rel="noopener">Cómo llegar</a>
+    <a class="boton sec" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Liturgia+del+ruido+-+Inauguracion&amp;dates=20261218T193000/20261218T213000&amp;ctz=Europe/Madrid&amp;location=Edificio+Cultural+Villa+de+Otura,+C/+Dr.+Severo+Ochoa,+Otura" target="_blank" rel="noopener">Guárdalo en tu calendario</a>
+    <a class="boton sec" href="https://www.youtube.com/watch?v=_WCCVqkTI9Q&amp;list=PLL6REb6JAFTE" target="_blank" rel="noopener">Escucha la lista</a>
+  </div>
+
+  <section class="videos" aria-label="Vídeos">
+    <h2>Tráiler</h2>
+    <figure class="vid h">
+      <iframe src="https://www.youtube-nocookie.com/embed/Ty3oiXO8Ma0" title="Liturgia del ruido · tráiler" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      <figcaption>Tráiler · música: «Anquilosante Love», F.R. Onetti</figcaption>
+    </figure>
+    <figure class="vid v">
+      <iframe src="https://www.youtube-nocookie.com/embed/r8OieyPUEaM" title="Liturgia del ruido · reel" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      <figcaption>Reel</figcaption>
+    </figure>
+  </section>
+
+  <p class="nota">Diez fotografías y diez canciones: cada imagen va unida a un disco. Las fotos se ven en la sala; la galería «Rock and rolla» vuelve a esta web cuando termine la exposición.</p>
+</main>
+<footer class="pie">
+  <p>© 2026 F.R. Onetti. All photographs are the author's work. Reproduction without permission is prohibited.</p>
+  <p><a href="index.html">Back to home</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
